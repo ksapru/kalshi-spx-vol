@@ -27,6 +27,6 @@ On Brier, Kalshi is slightly worse even on tight days (0.830 vs 0.809), so neith
 4. Realistic fills: book depth and resting orders inside the spread.
 5. A live monitor comparing paper P&L to this backtest.
 
-**AI tools.** [Fill in honestly, e.g. "Claude (Anthropic) wrote the code, ran the analysis and drafted this write-up. I [what you reviewed or changed], and can explain every line."]
+**AI tools.** Claude Code wrote the pipeline, pulled the data, ran the analysis and drafted this write-up; ChatGPT formatted the document; I used Gemini for research. I reviewed the code and results and directed the snapshot-time extension.
 
-**Time spent.** [your real number]
+**Time spent.** 5 hours
